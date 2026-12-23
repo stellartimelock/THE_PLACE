@@ -34,11 +34,9 @@ details.msec[open]{padding-bottom:12px}
 .food-nav-btn:disabled{opacity:.35;cursor:default}
 .food-track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;gap:12px;padding:2px 0 10px;scroll-padding-inline:2px;overscroll-behavior-x:contain;scrollbar-width:thin}
 .food-card{flex:0 0 82%;scroll-snap-align:start;background:#fff;border-radius:12px;box-shadow:0 2px 8px #0001;overflow:hidden}
-.food-card img{width:100%;aspect-ratio:4/3;max-height:220px;object-fit:cover;object-position:center;display:block}
-.food-card img.plate-left{object-position:left center}
-.food-card img.plate-cutlet{object-position:32% 50%}
-.food-card img.plate-up{object-position:center 40%}
-.food-card img.plate-mid{object-position:42% 50%}
+.food-card img{width:100%;aspect-ratio:19/10;max-height:220px;object-fit:cover;object-position:center;display:block}
+/* The three 4:3 photos keep the taller 4:3 card so their plates aren't cut at the sides. */
+.food-card img[src^="img/breakfast.jpg"],.food-card img[src^="img/eggs.jpg"],.food-card img[src^="img/hash.jpg"]{aspect-ratio:4/3}
 @media(min-width:701px){
 .food-nav{display:flex}
 .food-card{flex:0 0 300px}
